@@ -8,6 +8,18 @@
 body {
   background-color: blue;
   font-family:'Playwrite Australia";
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;  
+}
+main{
+  flex:1;
+  width:600px;
+}
+
+#projects{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
 }
 
 figure img{
