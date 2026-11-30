@@ -21,13 +21,13 @@
    <section id="projects">
      <h2>projects</h2>
      <figure>
-        <a href="https://codepen.io/editor/NAT-Tom/pen/01a116d5-39e7-7f48-bbb2-90553d3b2e83" target="_blank>
+        <a href="https://codepen.io/editor/NAT-Tom/pen/01a116d5-39e7-7f48-bbb2-90553d3b2e83" target="_blank">
          <img src="img/project1.jpg">
         </a>
         <figcaption>Project 1: Tribute Page</figcaption>
      </figure>
      <figure>
-        <a href="https://codepen.io/editor/NAT-Tom/pen/01a1d73e-dcc0-7ff0-86dd-609d8ba1901b" target="_blank>
+        <a href="https://codepen.io/editor/NAT-Tom/pen/01a1d73e-dcc0-7ff0-86dd-609d8ba1901b" target="_blank">
          <img src="img/project2(2).jpg">
          </a>
          <figcaption>Project 2: Product Page</figcaption>
