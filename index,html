@@ -19,7 +19,7 @@
       <p>Welcome to my Portfolio Page. I am Camille Tom, amd I design websites.</p>
    </section>
    <section id="projects">
-     <h2>projects</h2>
+     <h2>project1</h2>
      <figure>
         <a href="https://codepen.io/editor/NAT-Tom/pen/01a116d5-39e7-7f48-bbb2-90553d3b2e83" target="_blank">
          <img src="img/project1.jpg">
