@@ -15,6 +15,10 @@ body {
 main{
   flex:1;
   width:600px;
+  margin: auto;
+}
+#home{
+  min-height: 100vh;
 }
 
 #projects{
